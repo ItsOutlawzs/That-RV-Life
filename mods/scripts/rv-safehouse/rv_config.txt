@@ -1,0 +1,31 @@
+# rv-safehouse config - one "key = value" per line, "#" starts a comment. Edit, save, then restart the game.
+
+# Words that mark a vehicle model as an RV (only used when "Any vehicle can be a safehouse" is OFF in the settings page)
+rv_words = trotter,journey,osprey,willard,rv,camper,motorhome
+
+# Which side of the RV the side door is on (right/left) and how far along the RV (metres, negative = towards the back)
+door_side = right
+door_y = -0.5
+
+# Optional animations, written dictionary|clip. Empty = no animation.
+anim_sleep =
+anim_eat =
+
+# Default interactive spots (metres from the interior anchor), used until you place a bed/fridge/wardrobe yourself
+spot_sleep = -1.6,1.0
+spot_eat = 1.6,1.0
+spot_wardrobe = -1.6,-1.0
+
+# Sitting and holding food
+sit_back = -0.40
+sit_side = 0.05
+sit_up = -0.65
+sit_yaw = -170
+food_hand = 0.02,-0.10,0.00,130,120,-25
+
+# Interact key, only needed if you don't use ViceMenu (empty = E). Key names: E, F, G, X, C
+# key_interact =
+
+# Optional: metres around the RV menu spot where its prompt shows, and how fast the mouse / right stick turns the placing camera
+# menu_radius = 1.2
+# place_look = 1.0

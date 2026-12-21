@@ -1,0 +1,418 @@
+# rv-safehouse catalog:  category|label|model_name|price|z_offset|zone
+# categories: beds, tv, kitchen, storage, seating, tables, gaming, gameroom, lighting, decor, walldecor, outdoor, barricade
+# zone: sleep|eat|wardrobe|none (empty = the category's default). Names verified against Kerosene\objects.txt (GTA VI 1.0.2.1).
+# Edit freely, then restart the game. A name the game doesn't know shows '(not in this game)'.
+beds|Double bed|prop_am_bed_queen_01a|1200|0|
+beds|Double mattress|prop_am_mattress_double_02a|500|0|
+beds|Single mattress (worn)|prop_am_rub_mattress_01a|120|0|
+beds|Single mattress (rubbish)|prefab_am_rubbish_mattress_single_01|150|0|
+beds|Bed (motel style)|prop_am_bed_ky35_hse1b_01a|900|0|
+beds|Lounger bed|prop_am_lounger_bed_02a|450|0|
+beds|Lounger bed (alt)|prop_am_lounger_bed_02b|450|0|
+beds|Dog bed|prop_am_dog_bed_01a|60|0|
+beds|Bed pillow|prop_am_bedpillow_01b|40|0|
+tv|Flat TV|prop_am_tv_01a|450|0|
+tv|TV (modern)|prop_am_tv_10a|700|0|
+tv|TV (wide)|prop_am_tv_08b|650|0|
+tv|TV (medium)|prop_am_tv_05a|400|0|
+tv|TV (compact)|prop_am_tv_07a|300|0|
+tv|TV (older flatscreen)|prop_am_tv_02b|250|0|
+tv|TV (older flatscreen 2)|prop_am_tv_03a|250|0|
+tv|CRT TV|prop_am_rub_tv_01a|120|0|
+tv|CRT monitor|prop_am_monitor_crt_01a|90|0|
+tv|LCD monitor|prop_am_monitor_lcd_01a|150|0|
+tv|Laptop|prop_am_laptop_01a|250|0|
+tv|Stereo|prop_am_stereo_02a|200|0|
+tv|Radio|prop_am_radio_01a|60|0|
+tv|Alarm clock radio|prop_am_radio_alarm_01a|40|0|
+tv|Portable speaker|prop_am_speaker_portable_01a|80|0|
+kitchen|Fridge|prop_am_fridge_01d|600|0|
+kitchen|Fridge (tall)|prop_am_fridge_02a|650|0|
+kitchen|Half fridge|prop_am_fridge_half_01a|400|0|
+kitchen|Bar fridge|prop_am_bar_fridge_01a|350|0|
+kitchen|Bar fridge 2|prop_am_bar_fridge_02a|350|0|
+kitchen|Rubbish fridge (old)|prop_am_rub_fridge_01a|80|0|
+kitchen|Microwave|prop_am_microwave_01a|120|0|
+kitchen|Microwave 2|prop_am_microwave_01b|120|0|
+kitchen|Oven (old)|prop_am_rub_oven_01a|150|0|
+kitchen|Camping stove|prop_am_camping_stove_01a|90|0|
+kitchen|Coffee machine|prop_am_coffee_machine_02a|200|0|
+kitchen|Water cooler|prop_am_watercooler_01a|180|0|
+kitchen|Ice cooler box|prop_am_ice_cooler_01a|60|0|
+kitchen|Cafe counter|prop_am_counter_cafe_02a|700|0|
+kitchen|Burger meal|prop_am_food_burger_meal_01a|25|0|
+kitchen|Burger|prop_am_food_burger_01a|15|0|
+kitchen|Pizza box|prop_am_food_box_pizza_01a|20|0|
+kitchen|Fruit bowl|prop_am_bowl_fruit_01a|20|0|
+kitchen|Fruit bowl 2|prop_am_bowl_fruit_02a|20|0|
+kitchen|Soda cans pack|prop_am_soda_ecola_pack_01b|20|0|
+storage|Storage cabinet|prop_am_storage_cabinet_01a|300|0|
+storage|Drawers unit|prop_am_drawers_unit_01a|250|0|
+storage|Drawers unit 2|prop_am_drawers_unit_01c|250|0|
+storage|Cabinet with drawers|prop_am_cabinet_drawers_01a|280|0|
+storage|Cabinet with drawers 2|prop_am_cabinet_drawers_04a|280|0|
+storage|Locker|prop_am_locker_02b|220|0|
+storage|Mini drawers|prop_am_drawers_mini_02a|120|0|
+storage|Old drawers|prop_am_rub_drawers_01a|60|0|
+storage|Coat rack|prop_am_coatrack_01a|60|0|
+storage|Clothes horse|prop_am_clothes_horse_01a|50|0|
+storage|Shelving unit|prop_am_storage_shelf_03a|180|0|
+storage|Book shelf|prop_am_shelf_book_01a|220|0|
+seating|Sofa 3-seat|prop_am_sofa_01a_3s|700|0|
+seating|Sofa 3-seat 2|prop_am_sofa_02a_3s|700|0|
+seating|Sofa 2-seat|prop_am_sofa_10a_2s|500|0|
+seating|Sofa 2-seat 2|prop_am_sofa_21a_2s|500|0|
+seating|Armchair|prop_am_chair_arm_10a|250|0|
+seating|Armchair 2|prop_am_chair_arm_11a|250|0|
+seating|Leather chair|prop_am_chair_leather_02a|300|0|
+seating|Rocking chair|prop_am_chair_rocking_01a|200|0|
+seating|Camping chair|prop_am_chair_camping_01a|60|0|
+seating|Deck chair|prop_am_chair_deck_01a|60|0|
+seating|Dining chair|prop_am_chair_wood_02a|90|0|
+seating|Bar stool|prop_am_chair_stool_01a|70|0|
+seating|Corner sofa|prop_am_sofa_corner_01a|900|0|
+seating|Bench|prop_am_bench_int_02b|150|0|
+seating|Cushion|prop_am_cushion_02a|20|0|
+seating|Coffee table|prop_am_table_coffee_02a|150|0|
+seating|Dining table|prop_am_table_dining_02a|300|0|
+seating|Side table|prop_am_table_side_small_03a|80|0|
+seating|Desk|prop_am_desk_office_04b|220|0|
+lighting|Floor lamp|prop_am_light_floor_lamp_01a|90|0|
+lighting|Floor lamp (arc)|prop_am_light_floor_arc_01a|120|0|
+lighting|Globe lamp|prop_am_light_globe_lamp_01a|60|0|
+lighting|Table lamp (liquid)|prop_am_light_table_liquid_lamp_01a|70|0|
+lighting|Table lamp (task)|prop_am_light_table_task_02a|60|0|
+lighting|Salt lamp|prop_am_lamp_salt_01a|50|0|
+lighting|Candle lamp|prop_am_lamp_candle_01a|30|0|
+lighting|Pineapple lamp|prop_am_light_pineapple_lamp_01a|50|0|
+lighting|Chandelier|prop_am_light_chandelier_01a|400|0|
+lighting|Pendant light|prop_am_light_pendant_orb_02a|110|0|
+lighting|Ceiling light|prop_am_ceilinglight_01a|80|0|
+lighting|Wall sconce|prop_am_light_sconce_barn_01a|60|0|
+lighting|Lantern|prop_am_lantern_01a|40|0|
+lighting|Hanging lantern|prop_am_light_hanging_lantern_01a|60|0|
+lighting|Chinese lantern|prop_am_light_chinese_lantern_01a|40|0|
+lighting|Fairy lights|prop_am_fairylight_01d|45|0|
+lighting|Rope light|prop_am_rope_light_01c|40|0|
+decor|Yoga mat|prop_am_yogamat_01a|30|0|
+decor|Bamboo mat|prop_am_mat_bamboo_01a|40|0|
+decor|Flower pot|prop_am_garden_flower_01b|35|0|
+decor|Pot (roman)|prop_am_pot_roman_01a|50|0|
+decor|Vase|prop_am_vase_01a|40|0|
+decor|Vase (bamboo)|prop_am_vase_bamboo_01a|40|0|
+decor|Books|prop_am_books_01a|25|0|
+decor|Candles|prop_am_candles_01a|20|0|
+decor|Wall clock|prop_am_clock_wall_01a|45|0|
+decor|Grandfather clock|prop_am_clock_grandfather_01a|450|0|
+decor|Wall art|prop_am_house_wallart_03a|80|0|
+decor|Wall art 2|prop_am_house_wallart_07c|80|0|
+decor|Sculpture|prop_am_art_sculpture_01a|150|0|
+decor|Guitar (electric)|prop_am_guitar_electric_01a|300|0|
+decor|Chess set|prop_am_chess_01a|30|0|
+decor|Wind chimes|prop_am_wind_chimes_01a|25|0|
+decor|Gnome|prop_am_gnome_01a|30|0|
+decor|Pool table|prop_am_pool_table_01a|1200|0|
+decor|Swiss ball|prop_am_swissball_01a|25|0|
+barricade|Wood plank|prop_am_wood_plank_01a|20|0|
+barricade|Wood plank 2|prop_am_wood_plank_01b|20|0|
+barricade|Wood planks|prop_am_wood_planks_01a|40|0|
+barricade|Wood planks (wide)|prop_am_wood_planks_02a|40|0|
+barricade|Rough plank|prop_am_wood_plank_ky35_01a|20|0|
+barricade|Rough plank 2|prop_am_wood_plank_ky35_02a|20|0|
+barricade|Plywood stack|prop_am_plywood_stack_01a|60|0|
+barricade|Plywood stack 2|prop_am_plywood_stack_02a|60|0|
+barricade|Wood panel|prop_am_tilable_wood_01a|50|0|
+barricade|Wood panel 2|prop_am_tilable_wood_01b|50|0|
+barricade|Wood panel 3|prop_am_tilable_wood_01c|50|0|
+barricade|Wood panel 4|prop_am_tilable_wood_02a|50|0|
+barricade|Wood panel 5|prop_am_tilable_wood_02c|50|0|
+barricade|Shutter boards|prop_am_shuttering_01a|80|0|
+barricade|Steel sheet|prop_am_steel_sheet_01a|100|0|
+barricade|Steel sheet 2|prop_am_steel_sheet_02b|100|0|
+barricade|Drywall board stack|prop_am_drywall_stack_01a|60|0|
+barricade|Plaster wall panel|prop_am_wall_plaster_clean_sml_mid_01a|120|0|
+barricade|Plaster wall panel (tall)|prop_am_wall_plaster_clean_tall_mid_01b|160|0|
+barricade|Office partition|prop_am_partition_office_02a|120|0|
+barricade|Curtain|prop_am_curtain_ds08_apt_01a|70|0|
+barricade|Tarp (wire fence)|prop_am_fence_wire_tarp_01a|40|0|
+barricade|Tarp (wire fence 2)|prop_am_fence_wire_tarp_01b|40|0|
+barricade|Window canopy|prop_am_window_canopy_01a|90|0|
+barricade|Window canopy 2|prop_am_window_canopy_01b|90|0|
+barricade|Fence board|prop_am_fencetech_wood_11_plank|30|0|
+walldecor|Wall art 3|prop_am_house_wallart_03b|80|0|
+walldecor|Wall art 4|prop_am_house_wallart_06b|80|0|
+walldecor|Wall art 5|prop_am_house_wallart_10b|80|0|
+walldecor|Wall art 6|prop_am_house_wallart_11b|80|0|
+walldecor|Wall art 7|prop_am_house_wallart_13a|80|0|
+walldecor|Wall art 8|prop_am_house_wallart_15a|80|0|
+walldecor|Wall art 9|prop_am_house_wallart_17a|80|0|
+walldecor|Wall art 10|prop_am_house_wallart_18a|80|0|
+walldecor|Wall art 11|prop_am_house_wallart_19a|80|0|
+walldecor|Vintage map|prop_am_map_vintage_01a|70|0|
+walldecor|Mounted deer head|prop_am_trophy_deer_01a|220|0|
+walldecor|Deer antlers|prop_am_trophy_deer_antler_02a|150|0|
+walldecor|Mounted fish|prop_am_trophy_fish_01a|110|0|
+walldecor|Mounted fish 2|prop_am_trophy_fish_02a|110|0|
+walldecor|Mounted fish 3|prop_am_trophy_fish_03a|110|0|
+walldecor|Trophy plaque|prop_am_trophy_generic_03a|60|0|
+walldecor|Neon OPEN sign|prop_am_sign_neon_open_03a|150|0|
+walldecor|Neon cocktail sign|prop_am_sign_neon_cocktail_01a|150|0|
+walldecor|Neon sign (Patriot)|prop_am_sign_neon_patriot_01a|150|0|
+walldecor|Neon sign (Patriot beer)|prop_am_sign_neon_patriotbeer_01a|150|0|
+walldecor|Life ring|prop_am_lifering_01a|60|0|
+walldecor|Surfboard (wall)|prop_am_surfboard_01a|180|0|
+walldecor|Fire extinguisher (wall)|prop_am_extinguisher_wall_01a|60|0|
+walldecor|Hanging towels|prop_am_towels_hanging_01b|30|0|
+walldecor|Hanging towels 2|prop_am_towels_hanging_02b|30|0|
+walldecor|Fishing rod display|prop_am_fish_rod_display_01a|120|0|
+walldecor|Fishing rod rack|prop_am_rod_rack_02a|90|0|
+walldecor|Wind chimes 2|prop_am_wind_chimes_03a|25|0|
+walldecor|Wind chimes 3|prop_am_wind_chimes_04a|25|0|
+walldecor|Wall clock 2|prop_am_clock_wall_01b|45|0|
+walldecor|Wall clock (Ecola)|prop_am_clock_wall_ecola_01a|45|0|
+walldecor|Picture light|prop_am_light_sconce_picture_01a|55|0|
+walldecor|Picture light 2|prop_am_light_sconce_picture_02a|55|0|
+walldecor|Wall fan|prop_am_fan_wall_01a|90|0|
+walldecor|Wall speaker|prop_am_speaker_wall_01a|70|0|
+walldecor|US flag|prop_am_flag_nation_us_02a|40|0|
+walldecor|Leonida flag|prop_am_flag_leonida_state_seal_01a|40|0|
+walldecor|Vice City flag|prop_am_flag_vice_city_seal_01a|40|0|
+decor|Ceramic fish|prop_am_orn_fish_02a|30|0|
+decor|Surf ornament|prop_am_orn_surf_01a|30|0|
+decor|Seashell|prop_am_orn_shell_03a|20|0|
+decor|Horse figurine|prop_am_orn_horse_01b|35|0|
+decor|Rooster figurine|prop_am_orn_rooster_01a|35|0|
+decor|Elephant figurine|prop_am_orn_elephant_01a|35|0|
+decor|Crystal ball|prop_am_orn_crystal_ball_01a|40|0|
+decor|Decorative bowl|prop_am_orn_bowl_02a|25|0|
+decor|Decorative plate|prop_am_orn_plate_01a|25|0|
+decor|Decorative tray|prop_am_orn_tray_01a|25|0|
+decor|Stones|prop_am_orn_stones_01b|15|0|
+decor|Incense|prop_am_orn_spiritual_incence_01a|15|0|
+decor|Singing bowl|prop_am_orn_spiritual_bowl_singing_01a|40|0|
+decor|Figurine|prop_am_orn_figurine_01a|30|0|
+decor|Vase 3|prop_am_vase_06a|40|0|
+decor|Vase 4|prop_am_vase_08a|40|0|
+decor|Vase 5|prop_am_vase_19b|40|0|
+decor|Playing cards|prop_am_playing_cards_01a|8|0|
+decor|Guitar case|prop_am_guitar_case_01a|60|0|
+decor|Guitar (electric 2)|prop_am_guitar_electric_02a|300|0|
+decor|Guitar amp|prop_am_guitar_amp_02a|180|0|
+decor|Sport cap|prop_am_hat_sport_01a|20|0|
+decor|Thermos (Leonida)|prop_am_vacuum_bottle_leonida_01a|20|0|
+decor|Dog bowl|prop_am_dog_bowl_01a|15|0|
+decor|Laundry basket|prop_am_washing_basket_01a|25|0|
+decor|Clothes bag|prop_am_clothes_bag_01a|25|0|
+decor|Portable toilet|prop_am_toilet_portable_01a|120|0|
+decor|Toilet roll|prop_am_toiletroll_01a|5|0|
+decor|First aid kit|prop_am_con_firstaid_01a|40|0|
+decor|First aid bag|prop_am_com_bag_firstaid_01a|40|0|
+decor|Globe|prop_am_globe_01a|60|0|
+decor|Fan (desk)|prop_am_fan_desk_02a|50|0|
+decor|Fan (stand)|prop_am_fan_stand_01a|70|0|
+decor|Ceiling fan|prop_am_fan_ceiling_01a|110|0|
+decor|Jerry can|prop_am_jerrycan_01a|30|0|
+kitchen|Kettle|prop_am_kettle_01a|30|0|
+kitchen|Blender|prop_am_blender_01a|45|0|
+kitchen|Frying pan|prop_am_pan_01a|20|0|
+kitchen|Dish rack|prop_am_dishrack_01b|25|0|
+kitchen|Kitchen roll|prop_am_kitchen_roll_01a|5|0|
+kitchen|Coffee mug|prop_am_cup_mug_01a|5|0|
+kitchen|Mug (Sunrise RV)|prop_am_cup_mug_sunriserv_01a|8|0|
+kitchen|Mug (Leonida)|prop_am_cup_mug_leonida_01a|8|0|
+storage|Bathroom shelving|prop_am_bathroom_shelving_01a|110|0|
+storage|Coat rack 2|prop_am_coatrack_02a|60|0|
+storage|Storage tub|prop_am_storage_tub_01a|30|0|
+storage|Storage tub 2|prop_am_storage_tub_01b|30|0|
+storage|Shoe box|prop_am_shoe_box_01a|10|0|
+lighting|Kitchen fan light|prop_am_light_kitchen_fan_01a|80|0|
+lighting|Candle lantern|prop_am_light_glass_candle_lantern_01a|35|0|
+lighting|Lantern 2|prop_am_light_lantern_01b|40|0|
+seating|Folding chair|prop_am_chair_fold_01a|50|0|
+seating|Camping chair 2|prop_am_chair_camping_02a|60|0|
+seating|Canvas chair|prop_am_chair_canvas_01a|70|0|
+seating|Wicker chair|prop_am_chair_wicker_01a|110|0|
+seating|Wicker chair 2|prop_am_chair_wicker_02a|110|0|
+seating|Patio chair|prop_am_chair_metalpatio_01a|80|0|
+seating|Modern chair|prop_am_chair_modern_01a|120|0|
+seating|Stool 2|prop_am_chair_stool_02a|60|0|
+seating|Wooden bench|prop_am_bench_wood_01b|130|0|
+seating|Foam sofa|prop_am_sofa_foam_01a_1s|250|0|
+seating|Rattan sofa|prop_am_sofa_ratan_01a_2s|400|0|
+seating|Sofa 2-seat 3|prop_am_sofa_35a_2s|480|0|
+seating|Cushion 2|prop_am_cushion_02b|20|0|
+seating|Cushion 3|prop_am_cushion_03a|20|0|
+seating|Cushion 4|prop_am_cushion_04a|20|0|
+seating|Side table 2|prop_am_table_side_small_04a|80|0|
+seating|Coffee table 2|prop_am_table_coffee_03a|150|0|
+seating|Dining table 2|prop_am_table_dining_04a|300|0|
+seating|Wicker table|prop_am_table_wicker_01a|120|0|
+seating|Folding table|prop_am_table_plastic_folding_01a|60|0|
+seating|Desk 2|prop_am_desk_office_10a|220|0|
+outdoor|BBQ grill|prop_am_bbq_01a|200|0|
+outdoor|BBQ smoker|prop_am_bbq_smoker_01a|280|0|
+outdoor|Charcoal BBQ|prop_am_charcoal_bbq_fireking_01a|150|0|
+outdoor|Fire pit|prop_am_firepit_03a|140|0|
+outdoor|Chiminea|prop_am_chiminea_01a|160|0|
+outdoor|Patio heater|prop_am_patio_heater_01a|180|0|
+outdoor|Umbrella|prop_am_umbrella_souv_01a|60|0|
+outdoor|Parasol table|prop_am_table_parasol_01a|180|0|
+outdoor|Picnic table|prop_am_table_picnic_01a|220|0|
+outdoor|Patio table|prop_am_table_metalpatio_01a|140|0|
+outdoor|Small tent|prop_am_camping_tent_s_01a|180|0|
+outdoor|Large tent|prop_am_camping_tent_l_01b|320|0|
+outdoor|Packed tent|prop_am_camping_packed_tent_01a|60|0|
+outdoor|Beach lounger|prop_am_lounger_01a|120|0|
+outdoor|Beach lounger 2|prop_am_lounger_02a|120|0|
+outdoor|Beach parasol|prop_am_parasol_beach_01a|70|0|
+outdoor|Beach towel|prop_am_towel_beach_02a|15|0|
+outdoor|Surfboard|prop_am_surfboard_02a|200|0|
+outdoor|Kayak paddle|prop_am_kayak_paddle_01a|50|0|
+outdoor|Tackle box|prop_am_fishing_tacklebox_01a|50|0|
+outdoor|Fishing bucket|prop_am_fishing_bucket_01a|20|0|
+outdoor|Rod tripod|prop_am_rod_tripod_01a|40|0|
+outdoor|Garden hose|prop_am_garden_hose_01a|25|0|
+outdoor|Watering can|prop_am_wateringcan_01a|15|0|
+outdoor|Garden light|prop_am_garden_light_01a|35|0|
+outdoor|Garden gnome 2|prop_am_gnome_02a|30|0|
+outdoor|Flamingo ornament|prop_am_garden_ornament_flamingo_01a|30|0|
+outdoor|Inflatable flamingo|prop_am_inflatable_flamingo_01a|40|0|
+outdoor|Pool floatie|prop_am_inflatable_floatie_01a|25|0|
+outdoor|Firewood log|prop_am_log_03a|10|0|
+outdoor|Hay bale seat|prop_am_haybale_seating_01a|40|0|
+outdoor|Basketball|prop_am_basketball_01a|15|0|
+outdoor|Basketball hoop (stand)|prop_am_basketball_stand_01a|250|0|
+outdoor|Basketball hoop (rim, style 1)|prop_am_basketball_hoop_01d|120|0|
+outdoor|Basketball hoop (rim, style 2)|prop_am_basketball_hoop_01e|120|0|
+outdoor|Satellite dish|prop_am_satellite_dish_02a|120|0|
+tables|Metal desk|prop_am_desk_metal_01a|180|0|
+tables|Office desk (large 2)|prop_am_desk_office_10c|320|0|
+tables|Office desk (large 3)|prop_am_desk_office_12a|340|0|
+tables|Dressing table|prop_am_table_dressing_01a|220|0|
+tables|Dining table 3|prop_am_table_dining_05c|280|0|
+tables|Dining table 4|prop_am_table_dining_05d|280|0|
+tables|Dining table 5|prop_am_table_dining_06a|280|0|
+tables|Dining table 6|prop_am_table_dining_07c|280|0|
+tables|Dining table 7|prop_am_table_dining_08a|280|0|
+tables|Dining table 8|prop_am_table_dining_09a|280|0|
+tables|Dining table 9|prop_am_table_dining_10b|280|0|
+tables|Dining table 10|prop_am_table_dining_12b|280|0|
+tables|Dining table 11|prop_am_table_dining_13b|280|0|
+tables|Dining table 12|prop_am_table_dining_17c|280|0|
+tables|Dining table 13|prop_am_table_dining_20a|280|0|
+tables|Dining table 14|prop_am_table_dining_24b|280|0|
+tables|Dining table 15|prop_am_table_dining_01b|280|0|
+tables|Dining table 16|prop_am_table_dining_02b|280|0|
+tables|Dining table 17|prop_am_table_dining_04b|280|0|
+tables|Coffee table 1|prop_am_table_coffee_01a|140|0|
+tables|Coffee table 3|prop_am_table_coffee_02b|140|0|
+tables|Coffee table 5|prop_am_table_coffee_05a|140|0|
+tables|Coffee table 6|prop_am_table_coffee_09a|140|0|
+tables|Coffee table 7|prop_am_table_coffee_12a|140|0|
+tables|Coffee table 8|prop_am_table_coffee_13a|140|0|
+tables|Coffee table 9|prop_am_table_coffee_16a|140|0|
+tables|Coffee table 10|prop_am_table_coffee_17a|140|0|
+tables|Coffee table 11|prop_am_table_coffee_23a|140|0|
+tables|Coffee table 12|prop_am_table_coffee_26a|140|0|
+tables|Coffee table 13|prop_am_table_coffee_26b|140|0|
+tables|Coffee table 14|prop_am_table_coffee_27a|140|0|
+tables|Coffee table 15|prop_am_table_coffee_27b|140|0|
+tables|Coffee table 16|prop_am_table_coffee_34a|140|0|
+tables|Side table 1|prop_am_table_side_11a|90|0|
+tables|Side table 2|prop_am_table_side_13a|90|0|
+tables|Side table 3|prop_am_table_side_15a|90|0|
+tables|Side table 4|prop_am_table_side_18a|90|0|
+tables|Small side table 1|prop_am_table_side_small_01a|70|0|
+tables|Small side table 4|prop_am_table_side_small_05a|70|0|
+tables|Small side table 5|prop_am_table_side_small_06a|70|0|
+tables|Small side table 6|prop_am_table_side_small_07a|70|0|
+tables|Small side table 7|prop_am_table_side_small_08a|70|0|
+tables|Small side table 8|prop_am_table_side_small_09a|70|0|
+tables|Small side table 9|prop_am_table_side_small_10b|70|0|
+tables|Small side table 10|prop_am_table_side_small_12a|70|0|
+tables|Small side table 11|prop_am_table_side_small_13a|70|0|
+tables|Small side table 12|prop_am_table_side_small_14a|70|0|
+tables|Small side table 13|prop_am_table_side_small_14b|70|0|
+tables|Small side table 14|prop_am_table_side_small_17a|70|0|
+tables|Small side table 15|prop_am_table_side_small_19a|70|0|
+tables|Console table 1|prop_am_table_console_02a|200|0|
+tables|Console table 2|prop_am_table_console_03a|200|0|
+tables|Console table 3|prop_am_table_console_04a|200|0|
+tables|Console table 4|prop_am_table_console_05a|200|0|
+tables|Console table 5|prop_am_table_console_06a|200|0|
+tables|Console table 6|prop_am_table_console_08a|200|0|
+tables|Wooden table 1|prop_am_table_wood_05a|170|0|
+tables|Wooden table 2|prop_am_table_wood_05b|170|0|
+tables|Wooden table 3|prop_am_table_wood_06a|170|0|
+tables|Wooden table 4|prop_am_table_wood_07a|170|0|
+tables|Wooden table 5|prop_am_table_wood_09a|170|0|
+tables|Wooden table 6|prop_am_table_wood_cafe_01a|170|0|
+tables|Glass table|prop_am_table_glass_01a|260|0|
+tables|Hipster table|prop_am_table_hipster_01a|230|0|
+tables|Modern table|prop_am_table_modern_02d|320|0|
+tables|Metal table|prop_am_metal_table_01a|120|0|
+tables|Metal table 2|prop_am_table_metal_03a|120|0|
+tables|Plastic table|prop_am_table_plastic_02a|50|0|
+tables|Plastic table 2|prop_am_table_plastic_03a|50|0|
+tables|Plastic table 3|prop_am_table_plastic_04a|50|0|
+tables|Fast-food table|prop_am_table_fastfood_01a|90|0|
+tables|Barrel table|prop_am_table_barrel_01a|70|0|
+tables|Folding dining table|prop_am_table_dining_06a_folded|90|0|
+tables|Tablecloth table|prop_am_table_cloth_02a|120|0|
+tables|Workshop table|prop_am_tool_table_01a|160|0|
+tables|Paint table|prop_am_table_paints_01a|110|0|
+tables|Plain table 1|prop_am_table_01a|100|0|
+tables|Plain table 2|prop_am_table_02a|100|0|
+tables|Plain table 3|prop_am_table_03a|100|0|
+tables|Plain table 4|prop_am_table_04a|100|0|
+tables|Plain table 5|prop_am_table_05a|100|0|
+tables|Plain table 6|prop_am_table_08a|100|0|
+tables|Plain table 7|prop_am_table_12a|100|0|
+tables|Plain table 8|prop_am_table_16a|100|0|
+gaming|PC tower|prop_am_pc_tower_04a|900|0.78|
+gaming|PC|prop_am_pc_01a|650|0.78|
+gaming|PC 2|prop_am_pc_01b|650|0.78|
+gaming|Monitor (LCD 2)|prop_am_monitor_lcd_01d|320|0.78|
+gaming|Monitor (LCD 3)|prop_am_monitor_lcd_01g|380|0.78|
+gaming|Keyboard|prop_am_pc_keyboard_01a|70|0.78|
+gaming|Headphones|prop_am_headphones_01a|140|0.78|
+gaming|Laptop 2|prop_am_laptop_01b|900|0.78|
+gaming|Laptop 3|prop_am_laptop_02b|800|0.78|
+gaming|Tablet|prop_am_tablet_01a|350|0.78|
+gaming|Tablet 2|prop_am_tablet_02a|350|0.78|
+gaming|Desk speaker|prop_am_speaker_01a|90|0.78|
+gaming|Desk speaker 2|prop_am_speaker_03a|90|0.78|
+gaming|Bookshelf speaker|prop_am_speaker_08a|110|0.78|
+gaming|Bookshelf speaker 2|prop_am_speaker_09a|110|0.78|
+gaming|Studio microphone|prop_am_microphone_tabletop_02a|160|0.78|
+gaming|Internet modem|prop_am_modem_01a|60|0.78|
+gaming|Printer|prop_am_printer_02a|120|0.78|
+gaming|Desk phone|prop_am_phone_desk_01a|40|0.78|
+gaming|Security monitor|prop_am_cctv_monitor_01a|150|0.78|
+gaming|Security monitor 2|prop_am_cctv_monitor_03a|150|0.78|
+gaming|Turntable|prop_am_turntable_02b|220|0.78|
+gaming|Cable box|prop_am_tv_cablebox_01a|50|0.78|
+gameroom|Table tennis table|prop_am_table_tennis_01a|900|0|
+gameroom|DJ desk|prop_am_dj_desk_01a|700|0|
+gameroom|Server rack|prop_am_server_01a|800|0|
+gameroom|Server rack 2|prop_am_server_02a|800|0|
+gameroom|Server rack 3|prop_am_server_04b|800|0|
+gameroom|Server rack 4|prop_am_server_05a|800|0|
+gameroom|Server rack 5|prop_am_server_06a|800|0|
+gameroom|Server rack 6|prop_am_server_07a|800|0|
+gameroom|Small server|prop_am_server_small_01a|400|0|
+gameroom|Pool cue|prop_am_pool_cue_01a|40|0|
+gameroom|Snack vending machine|prop_am_vending_snacks_01a|900|0|
+gameroom|Soda vending machine|prop_am_vending_soda_01a|900|0|
+gameroom|Soda vending machine 2|prop_am_vending_soda_02a|900|0|
+gameroom|Coffee vending machine|prop_am_vending_coffee_01a|900|0|
+gameroom|Water vending machine|prop_am_vending_water_01a|900|0|
+seating|Office chair 1|prop_am_chair_office_01a|120|0|
+seating|Office chair 2|prop_am_chair_office_01b|120|0|
+seating|Office chair 3|prop_am_chair_office_03a|120|0|
+seating|Office chair 4|prop_am_chair_office_04a|120|0|
+seating|Office chair 5|prop_am_chair_office_06a|120|0|
+seating|Office chair 6|prop_am_chair_office_07a|120|0|
+seating|Office chair 7|prop_am_chair_office_08a|120|0|
+seating|Office chair 8|prop_am_chair_office_09a|120|0|
+seating|Office chair 9|prop_am_chair_office_sn42_01a|120|0|

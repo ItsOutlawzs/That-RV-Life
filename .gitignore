@@ -1,0 +1,5 @@
+store.json
+rv_layout.json
+rv_layout.bak
+*.log
+plugin/build/

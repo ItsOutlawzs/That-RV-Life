@@ -1,0 +1,3 @@
+# RV dealer list: name|model|price     (model = the name in ViceMenu's vehicle spawn list)
+Willard Trotter|trotter|12000
+Willard '83 Moocher|moocher|10000

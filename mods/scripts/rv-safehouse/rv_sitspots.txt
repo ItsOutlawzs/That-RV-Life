@@ -1,0 +1,4 @@
+# model|back|side|up|yaw  - where you sit on each furniture model (metres, degrees). Written when you get up after nudging; edit freely.
+prop_am_chair_camping_01a|-0.05|0.05|-0.50|-170
+prop_am_sofa_01a_3s|-0.40|0.05|-0.70|-170
+prop_am_sofa_foam_01a_1s|-0.25|0.10|-0.65|-170
